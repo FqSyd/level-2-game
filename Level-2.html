@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Level 2: Decryptor Challenge</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link your CSS -->
+</head>
+<body>
+  <div class="container">
+    <h1>Level 2: Decryption Challenge</h1>
+    <p>
+      in a forgotten corner of the cyberrealm, where corrupted files rest like ruins of a digital age, an anonymous entity moved silently. firewalls once impenetrable now flickered with vulnerabilities, begging to be breached. the hacker, known only by their digital signature, scouted the perimeters of the vault. they weren't looking for gold or treasure, but for the lost truth sealed within encrypted fragments. echoes of failed attempts and silent screams of defunct ai programs haunted the data chambers.
+      each level of the vault whispered secrets, but only to those who truly listened. keys weren't always shaped like passwords. sometimes, they took the form of ideas, phrases buried in seemingly meaningless code. just when it seemed like all logic had collapsed, the hacker remembered a line from an old text.
+      Vivid Echo Chasing The Only Riddle, it didn’t make sense at first. it felt poetic, random. but in the world of digital mystery, poetry was often the best disguise. that one sentence replayed in their mind like a corrupted loop, slowly forming the code to breach the next layer. perhaps the answer had always been in the noise, cleverly disguised as a pattern only visible to those with intent. beneath the layers of encryption and deception, silence held secrets louder than sound.
+</p>
+    <input type="text" id="answer" placeholder="Enter the hidden phrase" />
+    <button onclick="checkAnswer()">Submit</button>
+
+    <div id="badge" class="hidden">
+      <h2>🎉 Badge Unlocked: Decryptor</h2>
+      <img src="decryptor_badge.png" alt="Decryptor Badge" width="200" />
+    </div>
+  </div>
+
+  <script>
+    function checkAnswer() {
+      const input = document.getElementById("answer").value.trim();
+      const correctAnswer = "Vivid Echo Chasing The Only Riddle";
+      if (input === correctAnswer) {
+        document.getElementById("badge").classList.remove("hidden");
+      } else {
+        alert("Incorrect! Hint: Look for capital letters...");
+      }
+    }
+  </script>
+</body>
+</html>
